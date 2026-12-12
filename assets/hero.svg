@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Bikinin Online — independent builder studio. Small tools for hard questions.">
+  <rect width="1200" height="640" fill="#0e0e0d"/>
+  <!-- oversized question mark, cropped at the edge -->
+  <text x="1290" y="600" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="720" fill="none" stroke="#2c2c28" stroke-width="2">?</text>
+  <text x="1290" y="600" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-size="720" fill="#141413">?</text>
+
+  <!-- masthead -->
+  <text x="64" y="72" font-family="'Courier New', Courier, monospace" font-size="22" letter-spacing="5" fill="#f4f1ea">BIKININ ONLINE</text>
+  <text x="1136" y="72" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="17" letter-spacing="3" fill="#9b978c">INDEPENDENT BUILDER STUDIO</text>
+  <rect x="64" y="98" width="1072" height="2" fill="#f4f1ea"/>
+  <rect x="64" y="104" width="1072" height="1" fill="#55534c"/>
+
+  <!-- statement -->
+  <text x="60" y="252" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="148" letter-spacing="-4" fill="#f4f1ea">Small tools</text>
+  <text x="60" y="392" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="148" letter-spacing="-4" fill="#f4f1ea">for <tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-weight="normal" letter-spacing="-2">hard</tspan></text>
+  <text x="60" y="532" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="148" letter-spacing="-4" fill="#f4f1ea">questions<tspan font-family="Georgia, 'Times New Roman', Times, serif" font-style="italic" font-weight="normal" fill="#c8352a">.</tspan></text>
+
+  <!-- index line -->
+  <rect x="64" y="572" width="1072" height="1" fill="#55534c"/>
+  <text x="64" y="608" font-family="'Courier New', Courier, monospace" font-size="17" letter-spacing="3" fill="#9b978c">01 DATA TOOLS</text>
+  <text x="600" y="608" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="17" letter-spacing="3" fill="#9b978c">02 AUTOMATION</text>
+  <text x="1136" y="608" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="17" letter-spacing="3" fill="#9b978c">03 WEB INTERFACES</text>
+</svg>
