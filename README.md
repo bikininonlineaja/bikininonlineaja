@@ -45,6 +45,20 @@ No forecast. No accusation. A number should carry its window.
 
 <img src="assets/windowcheck.svg" width="100%" alt="WindowCheck: a generated scan example showing bridged ZEC / SOL at +31.06% over 24 hours and marked window sensitive. Shifting the whole window three hours gives +1.39%; shifting it twelve hours gives −6.72%.">
 
+<sub>CASE 003</sub>
+
+### PayoutGate
+
+**$54,477.59 raw. $42,180.64 eligible. HOLD.**
+
+A deterministic verification agent for volume-milestone claims on registered Solana pools. The policy is frozen and hashed before the tape is read, the trade data is recomputed inside a declared budget, and each claim ends in PAY, HOLD, or MANUAL with its evidence. In its labelled demo scenario — real pools and real data, cases selected after screening, not a real grant — RAYCAT crosses the $50,000 rung on raw volume, then falls below it under the frozen per-sender cap. One live claim was verified separately on the deployment.
+
+No LLM. No wallet. PAY is a recommendation, and an open cursor means MANUAL — never an invented number.
+
+**[Open the tool →](https://payoutgate-eta.vercel.app)** &nbsp;·&nbsp; [Read the source](https://github.com/bikininonlineaja/payoutgate) &nbsp;·&nbsp; [Watch the captioned local snapshot demo](https://youtu.be/ADzL8mWYaJo)
+
+<img src="assets/payoutgate.svg" width="100%" alt="PayoutGate: labelled demo scenario on real pools and real data. RAYCAT $54,477.59 raw, $42,180.64 eligible, HOLD; Tokabu PAY; JOB MANUAL with no figure invented.">
+
 ## Operating principles
 
 **Real data, or no verdict.**
